@@ -61,6 +61,11 @@ class Node{
 	   */
 	   public void preOrderTraversal(Node root){
 		//implement in here
+		   if(root != null){
+		         System.out.print(root.value + " ");
+		         preOrderTraversal(root.left);
+		         preOrderTraversal(root.right);
+		      }
 		   
 	   }
 
@@ -166,6 +171,7 @@ class Node{
 	      t1.insert(9);
 	      t1.insert(90);
 	      t1.insert(22);
+
 	            
 	      System.out.print("in-order :   ");
 	      t1.inOrderTraversal(t1.root);
