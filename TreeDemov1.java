@@ -126,7 +126,13 @@ class Node{
 	   */
 	   public int getMin(Node root){
       //implement in here
-	      return -1; 
+		   if(root == null){
+		         return -1;
+		      }
+		      while(root.left != null){
+		         root = root.left;
+		      }
+		      return root.value;
 	   }
 	  
 	  
@@ -137,7 +143,13 @@ class Node{
 	   */
 	   public int getMax(Node root){
       //implement in here
-		   return -1;
+		   if(root == null){
+		         return -1;
+		      }
+		      while(root.right != null){
+		         root = root.right;
+		      }
+		      return root.value;
 	   }
 	   
 	   
