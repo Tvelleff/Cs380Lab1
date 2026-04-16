@@ -106,7 +106,16 @@ class Node{
 	   */
 	   public boolean find(Node root, int key){
 		 //implement in here
-		  return false;
+		   while(root != null){
+		         if(root.value == key){
+		            return true;
+		         } else if(key < root.value){
+		            root = root.left;
+		         } else {
+		            root = root.right;
+		         }
+		      }
+		      return false;
 	   }
 	   
 	   
