@@ -58,6 +58,7 @@ class Node{
 	   /*
 	   pre-order traversal
 	   Prints the value of every node preorder
+	   * * @param root The starting node for the traversal.
 	   */
 	   public void preOrderTraversal(Node root){
 		//implement in here
@@ -73,6 +74,8 @@ class Node{
 	   
 	   /*
 	   in-order traversal
+	    Prints the value of every node in the order: Left, Root, Right.
+	    * * @param root The starting node for the traversal.
 	   */
 	   public void inOrderTraversal(Node root){
 	      //implement in here
@@ -87,8 +90,9 @@ class Node{
 	   
 	   /*
 	   post-order traversal
+	   * Prints the value of every node in the order: Left, Right, Root.
+	    * * @param root The starting node for the traversal.
 	   */
-	  
 	   public void postOrderTraversal(Node root){
       //implement in here
 		   if(root != null){
@@ -103,6 +107,9 @@ class Node{
 	   /*
 	   a method to find the node in the tree
 	   with a specific value
+	   * * @param root The starting node for the search.
+	    * @param key The integer value to search for.
+	    * @return true if a node with the key is found, false otherwise.
 	   */
 	   public boolean find(Node root, int key){
 		 //implement in here
@@ -123,6 +130,8 @@ class Node{
 	   /*
 	   a method to find the node in the tree
 	   with a smallest key
+	   * * @param root The starting node for the search.
+	    * @return The smallest integer value in the tree, or -1 if the tree is empty.
 	   */
 	   public int getMin(Node root){
       //implement in here
@@ -140,6 +149,8 @@ class Node{
 	   /*
 	   a method to find the node in the tree
 	   with a largest key
+	   * * @param root The starting node for the search.
+	    * @return The largest integer value in the tree, or -1 if the tree is empty.
 	   */
 	   public int getMax(Node root){
       //implement in here
